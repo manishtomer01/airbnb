@@ -1,0 +1,3 @@
+npx sequelize-cli init // setup sequilize cli                                           
+npx sequelize-cli migration:generate --name create-hotel-table  // for generating migrations
+npx sequelize-cli db:migrate // run migration                                      
