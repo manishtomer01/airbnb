@@ -1,6 +1,6 @@
-import dotenv from 'dotenv';
-dotenv.config();
-const config = {
+require('dotenv').config();
+
+module.exports = {
   development: {
     username: process.env.DB_USER,
     password: process.env.DB_PASSWORD,
@@ -8,6 +8,4 @@ const config = {
     host: process.env.DB_HOST,
     dialect: 'mysql',
   }
-}
-
-export default config;
+};
